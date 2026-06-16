@@ -1,0 +1,23 @@
+Current accepted result
+=======================
+
+Model:
+output_ml/models/small_unet_best.pt
+
+Contour post-processing:
+natural_smooth_live_edge
+
+Use these JSON contours:
+output_ml/auto_json_small_unet_best_natural_smooth/
+
+Use these comparison overlays:
+output_ml/comparison_overlays_small_unet_best_natural_smooth/
+
+Metrics:
+Average IoU: 0.9732
+Median IoU: 0.9760
+Average mean deviation: 5.53 px
+Status: 91 good / 1 needs review / 0 bad
+
+Details:
+output_ml/ACCEPTED_RESULT_natural_smooth.md

@@ -1,0 +1,93 @@
+photo,manual_json,model,prompt_source,auto_points,sam_score,mean_deviation_px,max_deviation_px,iou,outside_sections,inside_sections,status
+IMG_6636.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,50,0.9498065710067749,7.806291103363037,32.33356857299805,0.9761569865175478,18,15,good
+IMG_6637.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,54,0.9492712020874023,14.910043716430664,83.88082885742188,0.9497381538267399,13,14,good
+IMG_6638.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,47,0.9621596336364746,9.784366607666016,43.34247970581055,0.9606432551883167,13,15,good
+IMG_6639.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,26,0.9360411167144775,10.682469367980957,46.48925018310547,0.9617191883299047,25,17,good
+IMG_6640.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,39,0.9555449485778809,13.315938949584961,40.98419952392578,0.9530816576782504,13,12,good
+IMG_6641.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.9044462442398071,19.908409118652344,74.83700561523438,0.9322263299705495,14,10,good
+IMG_6642.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,36,0.9438674449920654,24.016761779785156,72.05876922607422,0.9042712226374799,16,11,good
+IMG_6643.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,59,0.9528536796569824,15.450922012329102,48.56008529663086,0.9479016650243817,19,20,good
+IMG_6644.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,60,0.9386887550354004,14.126235961914062,34.87450408935547,0.9441956288068792,15,10,good
+IMG_6645.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,29,0.8929014205932617,18.423192977905273,48.49899673461914,0.9442316620241411,8,12,good
+IMG_6646.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,33,0.8929132223129272,16.589303970336914,61.38720703125,0.9378845213272582,12,21,good
+IMG_6647.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,30,0.9309149980545044,19.556074142456055,85.33241271972656,0.9223200090136331,25,14,good
+IMG_6648.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,52,0.9523358345031738,14.095368385314941,40.75422668457031,0.9479596346493813,15,11,good
+IMG_6649.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,26,0.9526369571685791,13.877985000610352,42.985389709472656,0.9511363107157826,26,18,good
+IMG_6650.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9476602077484131,15.916685104370117,35.6832389831543,0.945447002696536,8,11,good
+IMG_6651.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9116166830062866,8.657962799072266,57.146419525146484,0.9743409649609733,23,52,good
+IMG_6652.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,67,0.9554527997970581,24.949907302856445,65.06639862060547,0.9138272242299088,17,12,good
+IMG_6653.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,51,0.943676233291626,10.797154426574707,32.45909118652344,0.9613506105158236,23,12,good
+IMG_6654.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,27,0.9433444738388062,15.303485870361328,36.04598617553711,0.9440391009599004,18,13,good
+IMG_6655.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.9552971124649048,14.247035026550293,58.75723648071289,0.9524455080220208,17,19,good
+IMG_6656.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,36,0.9627199172973633,21.230815887451172,58.18327331542969,0.9284597796178837,9,11,good
+IMG_6657.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,40,0.9209136962890625,16.61688232421875,74.44633483886719,0.9416684219003606,22,16,good
+IMG_6658.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,30,0.8833655118942261,16.759275436401367,61.700462341308594,0.9529410372614215,19,13,good
+IMG_6659.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,28,0.9625494480133057,23.4106388092041,54.47367477416992,0.931460090236931,14,12,good
+IMG_6660.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,26,0.9538154602050781,17.262283325195312,57.26899337768555,0.9424990308825429,29,30,good
+IMG_6661.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,27,0.9562007188796997,24.462610244750977,77.56626892089844,0.9076472200050036,11,13,good
+IMG_6662.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.9255554676055908,17.143712997436523,47.63034439086914,0.9356439954715666,11,7,good
+IMG_6663.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.9504941701889038,15.16814136505127,54.38969802856445,0.9446032929060234,13,20,good
+IMG_6664.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.940819263458252,7.806785583496094,36.807369232177734,0.9718957015490363,45,32,good
+IMG_6665.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,51,0.9329385757446289,9.389074325561523,40.169288635253906,0.9751919324117462,17,15,good
+IMG_6666.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.9065380096435547,11.548600196838379,60.400978088378906,0.9643098763378251,16,31,good
+IMG_6667.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9413069486618042,31.205846786499023,94.03158569335938,0.8789439256238605,14,15,needs review
+IMG_6668.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,35,0.9480129480361938,16.06914710998535,56.6839599609375,0.9409733399666383,20,12,good
+IMG_6669.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,40,0.9183310270309448,17.98630142211914,68.807861328125,0.9014802111257264,17,19,good
+IMG_6670.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,35,0.9350248575210571,29.392168045043945,74.18767547607422,0.8821791877025092,7,5,good
+IMG_6671.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,48,0.9500046968460083,16.127370834350586,45.00783157348633,0.9352807182098352,17,19,good
+IMG_6672.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,37,0.916092038154602,28.449726104736328,80.79972839355469,0.8592550615630312,19,8,needs review
+IMG_6673.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,38,0.9259346723556519,16.025827407836914,55.11980056762695,0.9442722681359045,27,23,good
+IMG_6674.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,43,0.9615883827209473,18.432575225830078,60.53044509887695,0.9285078698233483,22,12,good
+IMG_6675.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,31,0.9114011526107788,24.502592086791992,115.10202026367188,0.8960126064051661,14,11,good
+IMG_6676.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.9106640815734863,17.356342315673828,68.66748809814453,0.9223597933990256,15,28,good
+IMG_6678.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.9411319494247437,10.866476058959961,38.685306549072266,0.961406909132368,16,15,good
+IMG_6679.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,27,0.938740611076355,15.177950859069824,43.459468841552734,0.9436339958695623,14,15,good
+IMG_6680.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,38,0.891319751739502,24.271072387695312,106.73056030273438,0.875743133690365,19,17,needs review
+IMG_6681.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,37,0.924911618232727,18.358657836914062,91.33142852783203,0.9282707720694228,7,18,good
+IMG_6682.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,46,0.945091724395752,13.931268692016602,31.914491653442383,0.9508558198506105,11,14,good
+IMG_6683.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,40,0.9011098146438599,18.55200958251953,78.50146484375,0.9128122661486777,32,27,good
+IMG_6684.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,48,0.9707907438278198,17.165050506591797,47.348167419433594,0.94847869195489,16,7,good
+IMG_6685.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,33,0.9096150398254395,22.4176025390625,89.44538116455078,0.9120110110608096,13,24,good
+IMG_6686.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,45,0.8762693405151367,23.335247039794922,81.78612518310547,0.8689635131944571,11,5,needs review
+IMG_6687.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.8676667213439941,14.548907279968262,45.10282516479492,0.9461571332641475,14,14,good
+IMG_6688.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.9201921224594116,19.911012649536133,84.87799072265625,0.9090520703385341,21,24,good
+IMG_6689.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9291980266571045,24.253292083740234,68.70528411865234,0.8871823790884362,20,27,good
+IMG_6690.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9542694091796875,31.848922729492188,78.17430877685547,0.8756001910555821,5,5,needs review
+IMG_6691.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.9500857591629028,16.53327751159668,71.85009002685547,0.9338223137390468,8,10,good
+IMG_6692.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,33,0.9436994791030884,19.208675384521484,79.5434341430664,0.9307278604095975,32,21,good
+IMG_6693.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,26,0.9624642133712769,14.251611709594727,102.07151794433594,0.9461283110900346,20,18,good
+IMG_6694.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,33,0.946035623550415,12.991888999938965,50.70823287963867,0.9412978835053349,17,18,good
+IMG_6695.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.919990062713623,24.07600212097168,64.53071594238281,0.8854994983302634,10,9,good
+IMG_6696.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.95416259765625,16.532922744750977,45.95616912841797,0.9350944131899961,5,15,good
+IMG_6697.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,31,0.9273185729980469,21.523427963256836,61.81989669799805,0.8908555449785817,15,11,good
+IMG_6698.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.9290167093276978,19.196935653686523,78.76317596435547,0.9181058947539122,28,15,good
+IMG_6699.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,28,0.9364191293716431,18.774858474731445,44.57564926147461,0.9263400148478099,8,27,good
+IMG_6700.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,40,0.9169450998306274,21.17308807373047,104.39927673339844,0.9090743661288366,21,17,good
+IMG_6701.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,35,0.9709323048591614,7.570286273956299,28.108213424682617,0.9722019464720195,27,24,good
+IMG_6702.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.9039485454559326,26.75931167602539,70.3595962524414,0.8888244299411812,10,9,good
+IMG_6703.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,28,0.9530901908874512,10.90259075164795,46.8615608215332,0.9607385283736085,37,21,good
+IMG_6704.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,29,0.9155783653259277,22.702880859375,94.26679229736328,0.907941108659135,7,20,good
+IMG_6705.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.9091254472732544,13.399720191955566,60.22754669189453,0.9507395481892935,20,12,good
+IMG_6706.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,33,0.8848164081573486,20.33478546142578,94.3580551147461,0.9369101151356426,16,22,good
+IMG_6707.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,49,0.9006656408309937,31.341318130493164,112.3683853149414,0.844580973408851,17,9,needs review
+IMG_6708.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,29,0.9298621416091919,20.299896240234375,71.75897216796875,0.90800821971231,17,19,good
+IMG_6709.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,51,0.9110081195831299,21.428815841674805,57.446372985839844,0.9103065298172425,8,8,good
+IMG_6710.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.9270550012588501,11.401227951049805,33.818702697753906,0.9506758984503791,16,30,good
+IMG_6711.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,55,0.9564067125320435,11.349295616149902,31.59056854248047,0.9485390150836129,30,17,good
+IMG_6712.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,35,0.919558048248291,20.3485164642334,68.2972412109375,0.8899871411529583,22,19,good
+IMG_6713.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,24,0.9567340612411499,26.621553421020508,81.66875457763672,0.9221012308969877,13,7,good
+IMG_6714.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,25,0.926931619644165,26.128374099731445,65.29706573486328,0.8989624900239426,9,11,good
+IMG_6715.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,52,0.867626428604126,30.953493118286133,100.72803497314453,0.865279968174133,12,16,needs review
+IMG_6716.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,46,0.9497721195220947,11.040217399597168,38.883235931396484,0.9633685625550457,17,16,good
+IMG_6717.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,34,0.8859227895736694,28.38564109802246,115.56311798095703,0.8558432352146907,10,12,needs review
+IMG_6718.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.9273769855499268,12.595622062683105,33.68805694580078,0.9577900410677618,21,18,good
+IMG_6719.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,32,0.9119603633880615,17.20240592956543,59.981563568115234,0.92407387067924,32,8,good
+IMG_6720.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,35,0.8461213111877441,28.715145111083984,100.1423110961914,0.8526841261037073,21,14,needs review
+IMG_6721.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,27,0.9372783899307251,13.88892650604248,51.91758346557617,0.9564495784372303,12,16,good
+IMG_6722.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,28,0.93803870677948,17.357181549072266,77.40178680419922,0.925448192038894,12,11,good
+IMG_6723.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,31,0.9585238695144653,16.760723114013672,56.36953353881836,0.937903487309495,14,16,good
+IMG_6724.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,43,0.925194501876831,30.757801055908203,96.0545425415039,0.873394150875491,17,22,needs review
+IMG_6725.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,27,0.9201438426971436,15.264740943908691,45.64028549194336,0.9363521263126536,10,15,good
+IMG_6726.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,57,0.9292538166046143,14.136510848999023,51.55432891845703,0.9439981291440834,28,19,good
+IMG_6727.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,39,0.9541559219360352,31.356863021850586,101.84815979003906,0.863223158411978,14,20,needs review
+IMG_6728.jpg,True,sam_vit_b_prompted,manual_bbox_positive_and_negative_points,29,0.9546525478363037,31.322036743164062,92.10553741455078,0.9019452769452769,11,10,good
